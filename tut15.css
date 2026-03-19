@@ -1,0 +1,45 @@
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main {
+    width:400px;
+    height: 400px;
+    /* background: gray; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    animation-name:beat;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+}
+
+div{
+    width:40%;
+    height:80%;
+    background: yellowgreen;
+    border-radius: 50% 50% 0 0;
+    position: absolute;
+}
+.left {
+    transform: rotate(-47deg);
+    left: -5px;
+}
+.right {
+    transform: rotate(47deg);
+}
+@keyframes beat{
+    from{
+        transform: scale(0.8);
+    }
+    to{
+        transform: scale(0.5);
+    }
+}

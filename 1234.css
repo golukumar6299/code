@@ -1,0 +1,24 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ /* div{
+     background-image:   ; 
+    width: 50%;
+    height: 50%;
+    border: 1px solid black;
+}  */
+section{
+    /* background-image: url(./GoluBabuDjRK.jpeg); */
+    /* background-image: linear-gradient(violet,indigo,blue,green,yellow,orange,red); */
+    background-image:radial-gradient( to right ,red,yellow,blue,violet);
+    /* background-image:radial-gradient(red,yellow); */
+    /* background-image: url(./GoluBabuDjRK.jpeg); */
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 50%;
+    height:300px;
+    border:1px solid black;
+}

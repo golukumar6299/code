@@ -1,0 +1,23 @@
+div{
+    width:90vw;
+    height:40vh;
+    background: gray;
+
+}
+@media (max-width: 600px) {
+body{
+    background: aqua;
+}
+}
+
+@media (max-width: 100px) {
+    body{
+        background: red;
+    }
+    }
+
+    @media (max-width: 900px) {
+        body{
+            background: blue;
+        }
+        }

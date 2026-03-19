@@ -1,0 +1,32 @@
+div{
+    width:200px;
+    height:200px;
+    /* background-color: peru; */
+    background-color:#eeee12;
+
+     /* hexadecimal,rgb, hsl (iske andar 3 tarah se color pass krna hai).
+     (hue-0-360, saturation-0-100%, lightness-0-100%),lightness ko agar hum zero(0-black)
+     agr lightness ko 100% kr de too wo white bann jayega  */
+}
+section{
+    width:200px;
+    height:200px;
+    /* background-color: violet; */
+    /* background-color: #000000;    #000000(00red,00green,00blue)//black  
+     #ffffff //white */ 
+      /*#eeeeee //white light  */
+
+    /* background-color: #7f7f7f; */
+
+     /* rgb ki range 256 hoti hai aur usko 0-255 tk likhte hai rgb(0-255,0-255,0-255) */
+    /* rgb color is used */
+    background-color: rgb(255,130,000);
+
+}
+article{
+    width:200px;
+    height:200px;
+    /* background-color: blueviolet; */
+    background-color: hsl(160,50%,40%);
+    /* color ka intensetion kitna rahna chahiye usko kahte hai saturation */
+}

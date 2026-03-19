@@ -1,0 +1,91 @@
+/* .arrow {
+    width:50px;
+    height:50px;
+    background: red;
+    border-radius: 100%;
+    position: fixed;
+    top:80vh;
+    left:20vw;
+} */
+/* div{
+    width:30px;
+    height:30px;
+    background: #000;
+    border-radius: 50%;
+    position: static;
+    top:0px;
+} */
+/* div{
+    width:500px;
+    height:500px;
+    background: rgb(222, 188, 154);
+    position: relative;
+    top:100px;
+}
+section{
+    width:100px;
+    height:100px;
+    background: tomato;
+    position:absolute;
+    top:300px;
+} */
+/* 1 - fixed
+2 - sticky
+3 - static
+4 - relative
+5 - absolute
+
+sticky - agar wo apne position pe chale jane ke baad wo move nhi keta . */
+
+/* div{
+    width:100px;
+    height:100vh;
+    background: tomato;
+    position:absolute;
+    top:300px;
+} */
+
+/* div{
+    width:300px;
+    height:300px;
+    background: tomato;
+    position: absolute;
+    z-index: 1;
+}
+section{
+    width:200px;
+    height:200px;
+    background: yellow;
+    position:absolute;
+    top:150px;
+    z-index: 2;
+} */
+
+/* :root {
+--redColor:yellow;
+}
+
+div {
+    width:100px;
+    height:100px;
+    background:var(--redcolor);
+    margin:20px;
+}
+section {
+    width:100px;
+    height:100px;
+    background:var(--redcolor);
+    margin:20px;
+}
+main {
+    width:100px;
+    height:100px;
+    background:var(--redcolor);
+    margin:20px;
+}
+article {
+    width:100px;
+    height:100px;
+    background:var(--redcolor);
+    margin:20px;
+} */

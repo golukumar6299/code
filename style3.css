@@ -1,0 +1,16 @@
+[title=tinki]{
+    background-color: blueviolet;
+}
+[title^=t]{
+    background-color: aqua;
+}
+[title$=i]{
+    background-color: rgb(232, 172, 172);
+}
+[title*=-]{
+    background-color: rgb(211, 20, 20);
+}
+
+[title|="flower"]{
+    background-color: rgb(52, 20, 211);
+}

@@ -1,0 +1,44 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    background: #000;
+}
+
+div {
+    background: #fff;
+    margin:50px;
+    width: 400px;
+    height: 400px;
+    /* background: silver; */
+    /* border-width: 40px;
+      border-color:black ;
+    border-style:outsetvar(); */
+
+    /* sort Hand property */
+    /* border-right: 30px  dotted red;
+    border-bottom: 10px double  blue;
+    border-left: 20px  dashed green;
+    border-top: 20px  groove gray; */
+
+    /* border-width:10px 20px 30px  ;
+    border-color:red blue green gray ;
+
+    border-style:dotted double dashed groove ; */
+
+     /* border:20px solid; */
+     /* border-radius: 100%; */
+    
+     /* border-bottom-right-radius: ; */
+     /* border-bottom-right-radius: ;
+     border-bottom-right-radius: ; */
+   border-width: 50px 20px 100px 20px;
+   border-color: brown blue red blue; 
+    border-style: solid dotted double dotted;
+    border-bottom-right-radius: 50%;
+    border-bottom-left-radius: 50%;
+
+
+}
